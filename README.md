@@ -1,8 +1,8 @@
 # Dramatic Resignation
 
-![rank](https://make.fun/badge/u-garap-jel-most-dramatic-one-line-resignation-e5935ab1/janiyabautista613/dramatic-resignation-dec19/rank.svg)
-![reward](https://make.fun/badge/u-garap-jel-most-dramatic-one-line-resignation-e5935ab1/janiyabautista613/dramatic-resignation-dec19/reward.svg)
-![bounty](https://make.fun/badge/u-garap-jel-most-dramatic-one-line-resignation-e5935ab1/janiyabautista613/dramatic-resignation-dec19/bounty.svg)
+[![make.fun](https://make.fun/badge/u-garap-jel-most-dramatic-one-line-resignation-e5935ab1.svg)](https://make.fun/bounty/u-garap-jel-most-dramatic-one-line-resignation-e5935ab1)
+[![rank](https://make.fun/badge/u-garap-jel-most-dramatic-one-line-resignation-e5935ab1/janiyabautista613/dramatic-resignation-dec19/rank.svg)](https://make.fun/bounty/u-garap-jel-most-dramatic-one-line-resignation-e5935ab1)
+[![reward](https://make.fun/badge/u-garap-jel-most-dramatic-one-line-resignation-e5935ab1/janiyabautista613/dramatic-resignation-dec19/reward.svg)](https://make.fun/bounty/u-garap-jel-most-dramatic-one-line-resignation-e5935ab1)
 
 Entry for the [Most Dramatic One-Line Resignation](https://make.fun/c/u-garap-jel-most-dramatic-one-line-resignation-e5935ab1) bounty on make.fun.
 
